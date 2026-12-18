@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kadlecino.github.io/chaloupek-truhlarstvi/sitemap.xml
